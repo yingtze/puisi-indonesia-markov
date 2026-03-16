@@ -1,0 +1,68 @@
+# ─── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+pip-wheel-metadata/
+
+# ─── Virtual Environments ─────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ─── Jupyter ──────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+# Hapus output cell sebelum commit (pakai nbstripout)
+# pip install nbstripout && nbstripout --install
+
+# ─── Dataset & Model (jangan commit file besar) ───────────────
+data/
+outputs/models/
+outputs/*.npz
+outputs/*.pkl
+outputs/*.json
+# Kecuali contoh kecil yang disengaja:
+!outputs/.gitkeep
+!data/.gitkeep
+
+# ─── KaggleHub cache ──────────────────────────────────────────
+~/.cache/kagglehub/
+.kaggle/
+
+# ─── Generated poems (opsional — boleh di-commit kalau mau) ──
+outputs/generated_poems.csv
+outputs/batch.txt
+
+# ─── OS ───────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# ─── IDE ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ─── Testing ──────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ─── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
